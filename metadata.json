@@ -1,0 +1,5 @@
+{
+  "name": "Secure Image Gallery",
+  "description": "A modern and protected image gallery to showcase your photos securely. Features include drag-and-drop uploads, a modal viewer, and image protection measures.",
+  "requestFramePermissions": []
+}
